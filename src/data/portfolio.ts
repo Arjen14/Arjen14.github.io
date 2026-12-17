@@ -167,7 +167,7 @@ export const portfolioCopy: Record<Language, PortfolioDictionary> = {
         },
         {
           label: "Sistemas en Vivo",
-          value: "SmileManager · Fluxik ERP · Fluxik Reach · Collector's Vault",
+          value: "Fluxik Dental · Fluxik ERP · Fluxik Reach · Collector's Vault",
         },
       ],
       panelFooter: "Disponible para equipos remotos (Full-Time / Contract) y clientes freelance.",
@@ -364,7 +364,7 @@ export const portfolioCopy: Record<Language, PortfolioDictionary> = {
           title: "Fundador & Full-Stack SaaS Architect",
           org: "Fluxik Labs (Remoto)",
           summary:
-            "Diseño, desarrollo y despliegue en producción de SmileManager, Fluxik ERP, Fluxik Reach y Collector's Vault.",
+            "Diseño, desarrollo y despliegue en producción de la suite Fluxik Labs (Fluxik Dental, Fluxik ERP, Fluxik Reach) y Collector's Vault.",
         },
         {
           period: "5+ años acumulados",
@@ -453,7 +453,7 @@ export const portfolioCopy: Record<Language, PortfolioDictionary> = {
         },
         {
           label: "Live Systems",
-          value: "SmileManager · Fluxik ERP · Fluxik Reach · Collector's Vault",
+          value: "Fluxik Dental · Fluxik ERP · Fluxik Reach · Collector's Vault",
         },
       ],
       panelFooter: "Open to global remote roles (Full-Time / Contract) and freelance builds.",
@@ -650,7 +650,7 @@ export const portfolioCopy: Record<Language, PortfolioDictionary> = {
           title: "Founder & Full-Stack SaaS Architect",
           org: "Fluxik Labs (Remote)",
           summary:
-            "Architected and shipped SmileManager, Fluxik ERP, Fluxik Reach, and Collector's Vault to production.",
+            "Architected and shipped the Fluxik Labs suite (Fluxik Dental, Fluxik ERP, Fluxik Reach) and Collector's Vault to production.",
         },
         {
           period: "5+ years combined",

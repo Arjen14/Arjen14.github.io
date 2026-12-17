@@ -37,20 +37,20 @@ export const projects: ProjectItem[] = [
     category: "saas",
     featured: true,
     title: {
-      es: "SmileManager",
-      en: "SmileManager",
+      es: "Fluxik Dental (antes SmileManager)",
+      en: "Fluxik Dental (formerly SmileManager)",
     },
     subtitle: {
-      es: "SaaS Clínico Multi-tenant · 16 Módulos",
-      en: "Multi-tenant Clinical SaaS · 16 Modules",
+      es: "Suite Fluxik Labs · SaaS Clínico Multi-tenant (16 Módulos)",
+      en: "Fluxik Labs Suite · Multi-tenant Clinical SaaS (16 Modules)",
     },
     status: {
       es: "En producción",
       en: "In production",
     },
     description: {
-      es: "Plataforma SaaS en la nube para clínicas odontológicas con interfaz tipo escritorio multi-ventana, historia clínica inteligente, bot de reservas 24/7 y facturación bimoneda.",
-      en: "Cloud SaaS platform for dental clinics featuring a multi-window desktop UI, smart clinical records, 24/7 booking bot, and dual-currency billing.",
+      es: "Plataforma SaaS en la nube de Fluxik Labs para clínicas odontológicas con interfaz tipo escritorio multi-ventana, historia clínica inteligente, bot de reservas 24/7 y facturación bimoneda.",
+      en: "Cloud SaaS platform by Fluxik Labs for dental clinics featuring a multi-window desktop UI, smart clinical records, 24/7 booking bot, and dual-currency billing.",
     },
     architectureNote: {
       es: "Aislamiento multi-tenant en PostgreSQL, modo offline resiliente en IndexedDB/PWA, extensión Chrome MV3 para WhatsApp Web y agente fiscal local en Python.",
