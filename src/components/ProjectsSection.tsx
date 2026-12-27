@@ -95,33 +95,18 @@ export function ProjectsSection() {
                       className="object-cover object-top"
                     />
                   ) : project.logo ? (
-                    <div className="flex h-full w-full flex-col items-center justify-center gap-5 bg-zinc-950 p-6">
+                    <div className="flex h-full w-full flex-col items-center justify-center gap-4 bg-zinc-950 p-6">
                       <Image
                         src={project.logo}
                         alt={project.title[lang]}
                         width={200}
-                        height={52}
-                        className="h-11 w-auto object-contain"
+                        height={64}
+                        className={
+                          project.id === "autoclick-pro"
+                            ? "h-20 w-20 rounded-2xl object-contain"
+                            : "h-12 w-auto object-contain"
+                        }
                       />
-                      {project.reachLogo && (
-                        <div className="flex items-center gap-3 rounded-lg border border-[var(--border-subtle)] bg-[var(--bg-surface)] px-3.5 py-2">
-                          <Image
-                            src={project.reachLogo}
-                            alt="Fluxik Reach"
-                            width={32}
-                            height={32}
-                            className="h-8 w-8 rounded-md object-cover"
-                          />
-                          <div className="text-left">
-                            <p className="text-xs font-semibold text-[var(--text-primary)]">
-                              Fluxik Reach
-                            </p>
-                            <p className="font-mono text-[11px] text-[var(--accent-ai)]">
-                              Gemini API · MCP
-                            </p>
-                          </div>
-                        </div>
-                      )}
                     </div>
                   ) : (
                     <div className="flex h-full w-full flex-col justify-between bg-zinc-950 p-5">
